@@ -50,10 +50,7 @@
   },
   "whiteListMode": {
     "enable": false,
-    "whiteListIds": [
-      "",
-      ""
-    ],
+    "whiteListIds": [],
     "notes": "If enabled, only IDs in whiteListIds can use the bot."
   },
   "whiteListModeThread": {
@@ -63,7 +60,7 @@
   },
   "database": {
     "type": "sqlite",
-    "uriMongodb": "mongodb+srv://eryxenxdb:eryxenxdbgoatv2@cluster0.523a3n0.mongodb.net/?appName=Cluster0",
+    "uriMongodb": "REDACTED_MONGODB_URI",
     "autoSyncWhenStart": false,
     "autoRefreshThreadInfoFirstTime": true,
     "notes": "Recommended using 'mongodb' or 'sqlite'."
@@ -73,13 +70,13 @@
     "gmailAccount": {
       "email": "botofnexxo@gmail.com",
       "clientId": "848792512039-g3mlfd39p9ttu82ga4kahk6kadjr0hcp.apps.googleusercontent.com",
-      "clientSecret": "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",
-      "refreshToken": " ",
+      "clientSecret": "REDACTED_CLIENT_SECRET",
+      "refreshToken": "",
       "apiKey": ""
     },
     "gRecaptcha": {
       "siteKey": "6LfU0TUrAAAAAJVy_tm-q9xlEIEeyBK4N8VwuGdZ",
-      "secretKey": "6LfU0TUrAAAAAOR_CE7oZV-8Eo83LsJmb12-lWFb"
+      "secretKey": "REDACTED_RECAPTCHA_SECRET"
     }
   },
   "dashBoard": {
